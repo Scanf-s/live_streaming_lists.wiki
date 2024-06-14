@@ -3,12 +3,12 @@
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/4f17cfce-98cd-48f7-8511-c03713204864)
 
 ```bash
-git clone 
+git clone [URL]
 ```
 
 # 2. 해당 프로젝트 폴더로 이동 후, Github에 설정된 모든 branch 정보를 가져옵니다.
 
-> main, development, frontend, backend branch를 가져오게 됩니다.
+> main, development, frontend, backend branch에 대한 정보를 가져오게 됩니다. (브랜치를 가져오는것이 아님)
 
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/c3d7993f-c6eb-4723-aed9-0fdcc88ca961)
 
@@ -16,6 +16,7 @@ git clone
 
 ```bash
 git checkout -b feature-1
+git checkout -b [원하는Branch이름]
 ```
 
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/1999f1a8-691e-4d57-b033-f269e793c8f2)
@@ -23,7 +24,9 @@ git checkout -b feature-1
 # 4. 개발 후, 변경사항을 Commit 합니다.
 
 ```bash
-git commit -am "asdf"
+git status // 반드시 어떤 파일이 올라가는지 확인해주세요
+git add .
+git commit -m "커밋 메시지"
 ```
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/1c0f6845-6fe9-48dc-ba9e-9a1b402f8093)
 
@@ -31,6 +34,13 @@ git commit -am "asdf"
 
 ```bash
 git push origin feature-1
+git push [원격저장소(origin)] [자신이생성한branch이름]
+```
+
+> 만약 원격 저장소 경로 origin이 설정되어 있지 않다면, 다음과 같이 설정합니다.
+```bash
+git remote add origin [레포지토리URL]
+git push -u origin [자신이생성한branch이름]
 ```
 
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/825a446e-69a1-4ff7-b707-778375d791ac)
@@ -54,7 +64,9 @@ git push origin feature-1
 # 8. 만약 본인이 사용하는 브랜치가 아닌, 다른 Branch에서 Merge같은 변경사항이 일어난 경우
 
 > 만약 본인이 사용하는 브랜치가 아닌 다른 브랜치에서 Merge가 일어났다면,
-> 다음 명령어를 사용하여 로컬 브랜치를 최신 상태로 만듭니다. 여기서는 frontend 브랜치에서 작업 중이라고 가정합니다.
+> 다음 명령어를 사용하여 로컬 브랜치를 최신 상태로 만듭니다. 
+
+**여기서는 frontend 브랜치에서 작업 중이라고 가정합니다.**
 
 ```bash
 git checkout frontend
