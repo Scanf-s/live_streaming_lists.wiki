@@ -6,6 +6,12 @@
 git clone [URL]
 ```
 
+### 만약, 특정 branch에 대한 개발 내용이 적용된 프로젝트를 clone하고 싶다면, 다음 명령을 참고해주세요.
+
+```bash
+git clone --branch <가져오고싶은 내용이 담긴 Branch이름> [URL]
+```
+
 # 2. 해당 프로젝트 폴더로 이동 후, Github에 설정된 모든 branch 정보를 가져옵니다.
 
 > main, development, frontend, backend branch에 대한 정보를 가져오게 됩니다. (브랜치를 가져오는것이 아님)
@@ -25,9 +31,10 @@ git checkout -b [원하는Branch이름]
 
 ```bash
 git status // 반드시 어떤 파일이 올라가는지 확인해주세요
-git add .
+git add . // 만약 이상한 파일이 올라가있다면, .gitignore파일을 수정해주세요. 프로젝트 루트 폴더에 있습니다.
 git commit -m "커밋 메시지"
 ```
+
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/1c0f6845-6fe9-48dc-ba9e-9a1b402f8093)
 
 # 5. 원격 저장소 origin에 자신의 branch를 push 합니다.
@@ -54,12 +61,11 @@ git push -u origin [자신이생성한branch이름]
 
 # 7. 반드시 코드리뷰 후 Merge 버튼을 누릅니다.
 
-### 중요) 본인이 기능 개발한 feature 브랜치 이외의 branch (main, development, backend, frontend)는 절대로 지우시면 안됩니다!!
+> branch rule을 적용해서, 특정 branch는 삭제되지 않도록 바꾸었습니다.
+> code review 대상은 각자 맡은 파트의 동료를 1명 지정해주세요. 
+> 만약, 피치 못할 사정이 있다면 다른 동료를 선택하셔도 됩니다.
 
-> 반드시 자신이 생성한 feature branch만 `delete branch`를 눌러주세요!
-
-![image](https://github.com/Scanf-s/Django-youtube-restapi-project/assets/105439069/5e48db8a-eae2-4cd7-bda4-55d7fb29f238)
-
+![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/38db4231-f476-419d-9ea5-61f7bb2d9c8f)
 
 # 8. 만약 본인이 사용하는 브랜치가 아닌, 다른 Branch에서 Merge같은 변경사항이 일어난 경우
 
@@ -68,7 +74,11 @@ git push -u origin [자신이생성한branch이름]
 
 **여기서는 frontend 브랜치에서 작업 중이라고 가정합니다.**
 
+만약, Frontend branch에 동료가 merge를 수행하였는데, 본인의 작업은 아직 못한경우
+
 ```bash
 git checkout frontend
 git pull origin frontend
 ```
+
+충돌이 발생한경우, 잘 해결하시면 됩니다. (Chat GPT에게 물어보는것을 추천드립니다.)
