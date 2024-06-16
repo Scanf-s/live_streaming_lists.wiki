@@ -3,10 +3,10 @@
 ![image](https://github.com/Scanf-s/live_streaming_lists/assets/105439069/4f17cfce-98cd-48f7-8511-c03713204864)
 
 ```bash
-git clone [URL]
+git clone [URL] // 이 명령어는 EC2에 프로젝트 배포 시 사용 예정입니다. (최종적으로 main에 개발 내용 merge한 상태)
 ```
 
-### 만약, 특정 branch에 대한 개발 내용이 적용된 프로젝트를 clone하고 싶다면, 다음 명령을 참고해주세요.
+## 만약, 특정 branch에 대한 개발 내용이 적용된 프로젝트를 clone하고 싶다면, 다음 명령을 사용해주세요!!
 
 ```bash
 git clone --branch <가져오고싶은 내용이 담긴 Branch이름> [URL]
