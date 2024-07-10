@@ -1,6 +1,10 @@
-# User
+# Inbanglist API List
 
-## API 요약
+> 소개글
+
+## User
+
+### API 요약
 
 | 기능 | HTTP 메서드 | API Path | Request | Response |
 |------|-------------|----------|---------|----------|
